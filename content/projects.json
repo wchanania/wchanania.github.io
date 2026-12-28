@@ -18,6 +18,12 @@
         ]
       },
       {
+        "h": "The rollout",
+        "p": [
+          "I launched it with a first group that included most of the support team, and presented it to them live. Then I read through the conversations people had with it to see where it helped an investigation and what to improve."
+        ]
+      },
+      {
         "h": "The result",
         "p": [
           "Investigation time fell 62% across the three teams."
@@ -41,13 +47,15 @@
         "h": "What I did",
         "p": [
           "I got access to the integration database and queried it directly. The failures traced back to three causes: customer data integrity, faulty SQL logic, and edge cases the code didn’t handle.",
-          "I then built a React dashboard to track trends and resolution, with Python and JavaScript workflows in Retool that connect to Slack."
+          "I then built a React dashboard to track trends and resolution, with Python and JavaScript workflows in Retool that connect to Slack.",
+          "Later I rebuilt the dashboard so every chart reads from the same dataset, and added failure and resolution trends over time. After I found an outage, I added a check that compares the imports that ran in the past 24 hours with the number expected, so a quiet failure shows up too.",
+          "I also built automatic triage for three types of integration, including file transfers. I worked through the error cases with the integrations team first, to decide what could be automated and what needed a person."
         ]
       },
       {
         "h": "The result",
         "p": [
-          "More than 40 integrations were fully resolved in three months, and the rest are tracked. Related auto-triage workflows now detect a new failure, diagnose it, and start client outreach before a ticket is filed. Customer-reported tickets fell by about 17% a month, measured in Zendesk."
+          "More than 40 integrations were fully resolved in three months, and the rest are tracked. The triage workflows now detect a new failure, diagnose it, and start client outreach before a ticket is filed. Customer-reported tickets fell by about 17% a month, measured in Zendesk."
         ]
       }
     ]

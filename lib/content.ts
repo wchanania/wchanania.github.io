@@ -41,6 +41,7 @@ export const customers = [
 
 // Facts for the assistant that have no page of their own.
 export const background = [
+  'When he automates client support, he first works out which cases can be automated and which need a human touch.',
   'When he troubleshoots for a customer, he looks for the long-term problem as well as the immediate one. If he does not know an answer, he says so and finds the person who does.',
   'He likes teaching: he has mentored teammates, trained new hires, and trained law firm partners one on one.',
   'He has worked directly with customers in every role: web hosting customers, law firm partners, insurance customers, small-business owners, and now enterprise commercial real estate clients.',
