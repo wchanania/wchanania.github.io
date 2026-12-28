@@ -3,7 +3,7 @@
     "company": "VTS",
     "headline": "Principal Customer Success Engineer",
     "dates": "2024 – Present",
-    "summary": "I work with enterprise commercial real estate clients on the integrations their buildings depend on, and I build the automation and AI that catch problems before those clients have to call.",
+    "summary": "I work with enterprise commercial real estate clients. I fix their integrations, then build tools so they stay fixed.",
     "roles": [
       {
         "title": "Principal Customer Success Engineer",
@@ -63,7 +63,7 @@
           },
           {
             "h": "On-site troubleshooting",
-            "t": "Took on a long-standing hardware problem at a key client’s building. I visited several times, worked through it with the client’s side and our own teams until we had a lasting fix, and the relationship came out stronger."
+            "t": "Took on a hardware problem that had troubled a key client’s building for a long time. I went back several times until it was fixed for good, which also strengthened the relationship."
           },
           {
             "h": "Enterprise migration",
@@ -79,11 +79,11 @@
           },
           {
             "h": "Team leadership",
-            "t": "Stepped in as acting team manager during a 6-month leadership leave, and kept the team steady and productive through a period of change. Drove the interviewing, hiring, and onboarding of 3 new team members."
+            "t": "Stepped in as acting team manager during a 6-month leadership leave, and kept the team productive through a period of change. Drove the interviewing, hiring, and onboarding of 3 new team members."
           },
           {
             "h": "Ticket ownership",
-            "t": "In less than a year, resolved 21% of all the tickets the team had ever received, and cleared more than 200 others from the backlog. I look for the long-term problem behind a ticket as well as the immediate one."
+            "t": "In less than a year, resolved 21% of all the tickets the team had ever received, and cleared more than 200 others from the backlog."
           },
           {
             "h": "Mentoring",
@@ -119,7 +119,7 @@
     "company": "Clearcover",
     "headline": "Senior Product Support Engineer",
     "dates": "2022 – 2023",
-    "summary": "I started in product support, was promoted within the year, and built the tools that let the support team solve customer problems without waiting on engineering.",
+    "summary": "I started in product support and was promoted within the year. I built tools so support could fix customer problems without waiting on engineering.",
     "roles": [
       {
         "title": "Senior Product Support Engineer",
@@ -219,7 +219,7 @@
     "company": "Morrison & Foerster",
     "headline": "Senior Computer Support Engineer",
     "dates": "2018 – 2019",
-    "summary": "I gave white-glove support to more than 200 partners and 1,000 staff, and automated the requests that came up most.",
+    "summary": "I supported more than 200 partners and 1,000 staff. When the same request kept coming up, I automated it.",
     "roles": [
       {
         "title": "Senior Computer Support Engineer",
@@ -250,7 +250,7 @@
     "company": "InMotion Hosting",
     "headline": "Jr. Systems Administrator",
     "dates": "2018",
-    "summary": "I helped web hosting customers around the world by phone, chat, and email, and fixed the servers, sites, and databases behind their problems.",
+    "summary": "I helped web hosting customers by phone, chat, and email, and fixed their servers, sites, and databases.",
     "roles": [
       {
         "title": "Jr. Systems Administrator",
@@ -262,7 +262,7 @@
           },
           {
             "h": "Phone, chat, and email",
-            "t": "Averaged 8 customer conversations an hour against a goal of 5, and helped frustrated customers quickly and with compassion."
+            "t": "Averaged 8 customer conversations an hour against a goal of 5."
           },
           {
             "h": "Linux hosting",

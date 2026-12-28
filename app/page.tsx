@@ -14,7 +14,8 @@ export default function Home() {
             <img src="/img/will.jpg" width={300} height={312} alt="Will Chanania" />
             <div><h1>{site.name}</h1><p>{site.role} at <Link href="/career/vts/">VTS</Link></p><p className="dim">New York</p></div>
           </div>
-          <p className="pitch">{site.pitch}</p>
+          <p className="pitch">{site.headline}</p>
+          <p className="under">{site.pitch}</p>
           <AskBox />
           <p className="links"><a href={site.linkedin}>LinkedIn</a><a href={site.github}>GitHub</a><Link href="/resume/">Resume</Link><Link href="/contact/">Contact</Link></p>
         </div>

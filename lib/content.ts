@@ -12,7 +12,8 @@ export const site = {
   name: 'Will Chanania',
   url: 'https://willchanania.com',
   role: 'Principal Customer Success Engineer',
-  pitch: 'I help enterprise clients get their integrations working and keep them that way, and I build the automation and AI that catch problems before clients have to call.',
+  headline: 'When enterprise clients need technical expertise, I show up.',
+  pitch: 'I fix the integrations they depend on at VTS, then build tools so they stay fixed.',
   linkedin: 'https://www.linkedin.com/in/will-chanania',
   github: 'https://github.com/wchanania',
 };
@@ -32,11 +33,11 @@ export const tools = [
 
 // How the home page introduces the customer-facing side of the career.
 export const customers = [
-  { h: 'Enterprise clients', t: 'I’m a primary technical contact for commercial real estate clients. I moved 13 of them to new infrastructure in about two months, working with each client’s IT team on the outreach, the scheduling, and the server work.', href: '/career/vts/', where: 'VTS' },
-  { h: 'Showing up in person', t: 'To solve a long-standing hardware problem at a key client’s building, I went there several times, until we had a fix that lasted. The relationship came out stronger.', href: '/career/vts/', where: 'VTS' },
-  { h: 'When something breaks', t: 'I step in right away and stay until it’s fixed. I resolved one enterprise client’s escalation in under a week, and I’ve met with a client’s executives to explain what failed and how we’d prevent a repeat.', href: '/career/vts/', where: 'VTS' },
-  { h: 'White-glove support', t: 'I supported more than 200 partners and 1,000 staff at one law firm, then 600 people at another, where I trained partners one on one.', href: '/career/davis-polk/', where: 'Davis Polk' },
-  { h: 'Front-line support', t: 'I helped web hosting customers by phone, chat, and email, and had the highest average satisfaction score of any support representative during my time there.', href: '/career/inmotion-hosting/', where: 'InMotion Hosting' },
+  { h: 'Enterprise clients', t: 'I’m a primary technical contact for commercial real estate clients. When 13 of them had to move to new infrastructure, I worked with each IT team to get it done. All 13 were moved in about two months.', href: '/career/vts/', where: 'VTS' },
+  { h: 'Showing up in person', t: 'One key client had a hardware problem that had gone on for a long time. I kept going back to the building until it was fixed for good.', href: '/career/vts/', where: 'VTS' },
+  { h: 'When something breaks', t: 'I closed one client’s escalation in under a week. Another time, I sat down with a client’s executives and explained what had failed and what we were changing.', href: '/career/vts/', where: 'VTS' },
+  { h: 'White-glove support', t: 'I supported 200 partners and 1,000 staff at one law firm, then 600 people at another. I trained partners one on one.', href: '/career/davis-polk/', where: 'Davis Polk' },
+  { h: 'Front-line support', t: 'I helped web hosting customers by phone, chat, and email. I had the best customer satisfaction score of any rep while I was there.', href: '/career/inmotion-hosting/', where: 'InMotion Hosting' },
 ];
 
 // Facts for the assistant that have no page of their own.
