@@ -38,6 +38,14 @@
           {
             "h": "Training",
             "t": "Trained 13 engineers and analysts across Integrations, Customer Success, Hardware, and Data on Retool and automation design, so workflows no longer depend on a single maintainer."
+          },
+          {
+            "h": "Production code",
+            "t": "Shipped 3 pull requests to the production codebase, both bug fixes and new features, reviewed and approved by staff engineers."
+          },
+          {
+            "h": "Shared AI skills",
+            "t": "Co-maintain a shared GitHub repository of Claude skills used across teams, including a Jira ticket creator, a troubleshooter, and code QA."
           }
         ]
       },
@@ -60,7 +68,11 @@
           {
             "h": "Automation pipeline",
             "id": "pipeline",
-            "t": "Built and owned an integration ecosystem across n8n, Workato, and Retool that runs 200+ times daily, connecting Zendesk, Jira, and Slack for ticket creation, escalation routing, squad assignment, and status syncing."
+            "t": "Built and owned an integration ecosystem across n8n, Workato, and Retool that runs 200+ times daily, connecting Zendesk, Jira, and Slack for ticket creation, escalation routing, squad assignment, and status syncing. More than 20 people across teams use it."
+          },
+          {
+            "h": "Zendesk app",
+            "t": "Developed a custom Zendesk app that replaced an escalation process spread across 5+ channels with a single automated one."
           },
           {
             "h": "Escalation analytics",
@@ -72,7 +84,7 @@
           },
           {
             "h": "Self-service tools",
-            "t": "Created 14 Retool automations that removed 10+ hours of repetitive manual work per week."
+            "t": "Created 14 Retool automations that removed 10+ hours of repetitive manual work per week. They include a property deletion tool that saves 5+ hours per request and a work order migration tool that saves about 4."
           }
         ]
       }
@@ -91,7 +103,15 @@
         "points": [
           {
             "h": "Support platform",
-            "t": "Designed and developed a Flask web application that integrated 11+ REST APIs, automated over 20 customer support processes, and lowered production bug escalations by 30%. More than 40 people used it."
+            "t": "Designed and developed a Flask web application that integrated 11+ REST APIs, automated over 20 customer support processes, and lowered production bug escalations by 30%. More than 40 people used it. It was unit-tested with Python mock and is still in use today."
+          },
+          {
+            "h": "Renewal bug",
+            "t": "Worked with leadership to remediate 1,000+ insurance policies affected by a renewal bug, so customers didn’t lose coverage and $750k+ in revenue was protected."
+          },
+          {
+            "h": "Login standard",
+            "t": "Set the company standard for using the Okta API to control who can sign in to new services."
           },
           {
             "h": "Build and deployment",

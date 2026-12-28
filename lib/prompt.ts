@@ -1,12 +1,13 @@
-import { education, interests, jobs, pages, projects, site, tools } from './content.ts';
+import { background, education, interests, jobs, pages, projects, site, tools } from './content.ts';
 
-// Everything the assistant knows is already public on this site.
+// Everything the assistant knows is public: it comes from this site's content files.
 const facts = [
   `Name: ${site.name}. Role: ${site.role} at VTS (View The Space), New York.`,
   ...jobs.map((j) => `## ${j.company} (${j.dates}), page /career/${j.slug}/\n${j.roles.map((r) => `${r.title}, ${r.dates}\n${r.points.map((p) => `- ${p.t}`).join('\n')}`).join('\n')}`),
   ...projects.map((p) => `## Project: ${p.title}, page /projects/${p.slug}/\n${p.context} ${p.summary}\n${p.sections.map((s) => `${s.h}: ${s.p.join(' ')}${s.table ? ' ' + s.table.map((r) => r.join(' | ')).join('; ') : ''}`).join('\n')}`),
   `## Education\n${education.map((e) => `- ${e.school}: ${e.detail}`).join('\n')}`,
   `## Tools\n${tools.map(([k, v]) => `- ${k}: ${v}`).join('\n')}`,
+  `## Background\n${background.map((b) => `- ${b}`).join('\n')}`,
   `## Interests\n${interests}`,
 ].join('\n\n');
 

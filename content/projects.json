@@ -53,6 +53,44 @@
     ]
   },
   {
+    "slug": "eden-trading-post",
+    "title": "Eden Trading Post",
+    "summary": "A platform that takes Pokémon cards from the scanner to eBay, using a computer vision model I trained on a dataset I labeled myself.",
+    "context": "A trading card business I run with two partners. I’m the only developer, and I build it with Claude Code. In production since May 2026.",
+    "source": "https://universe.roboflow.com/wills-workspace-45s1m/eden-trading-post",
+    "sourceLabel": "See the dataset on Roboflow",
+    "sections": [
+      {
+        "h": "What it does",
+        "p": [
+          "Cards go through a document scanner in batches. The platform works out which card each one is, prices it from several market sources, tracks which box and row it sits in, and helps list it on eBay. When it isn’t sure about a card, it asks a person, and each confirmed match becomes a reference photo for the next scan.",
+          "It also sells digital code cards without anyone touching the order. An eBay sale triggers a webhook, the platform assigns the codes, sends them to the buyer, and marks the order shipped."
+        ]
+      },
+      {
+        "h": "The model I trained",
+        "p": [
+          "I labeled 312 card scans in Roboflow, marking about 3,000 regions of 10 kinds, such as the name, HP, card number, and rarity symbol. I then trained a YOLOv8 model on them with my own GPU. It scores 98.7% mAP50 on the validation images, a standard measure of how well it finds each region.",
+          "The regions it finds feed text recognition. That is one signal among several: image embeddings from CLIP, perceptual hashes, text read off the card, and a Claude vision check for the hardest cards. They’re compared against a catalog of about 26,000 cards, and no single signal can skip the rest."
+        ]
+      },
+      {
+        "h": "When a 99% score was wrong",
+        "p": [
+          "My first model scored even higher, at 99.1%, but it kept misreading card names. The score couldn’t show why, because it was measured against the same bad labels the model had learned from.",
+          "I had removed one label type, and the numbers behind the others no longer lined up with their names. The model had learned that a card’s name was the whole card, and that its number was where the name is. I found it by checking the label positions directly, fixed the dataset, retrained, and tested the new model on real scans instead of trusting the score."
+        ],
+        "figure": "labels"
+      },
+      {
+        "h": "How it’s built",
+        "p": [
+          "The backend is Python with FastAPI, PostgreSQL, and Celery, and the frontend is React and TypeScript, all running in Docker. More than 9,000 automated tests cover it. Health checks and price checks post to Discord when something needs attention."
+        ]
+      }
+    ]
+  },
+  {
     "title": "Power grid outage risk",
     "summary": "A platform that predicts county-level power outage risk across the U.S. from outage, weather, grid, and population data.",
     "context": "Team project with Seungeun Lee, Elina Adibi, and Jithendra Puppala, spring 2026.",
