@@ -4,7 +4,7 @@ import { createContext, useCallback, useContext, useEffect, useRef, useState, ty
 import { ask, explain, type Message } from '@/lib/ask';
 import { pages } from '@/lib/content';
 
-const SUGGESTIONS = ['What has Will built with AI?', 'How does the support agent work?', 'Where has Will saved money?'];
+const SUGGESTIONS = ['How does Will work with clients?', 'What has Will built with AI?', 'How does Will handle outages?'];
 type Turn = Message & { failed?: boolean };
 const Ctx = createContext<(question?: string) => void>(() => {});
 export const useAsk = () => useContext(Ctx);

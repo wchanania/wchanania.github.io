@@ -123,6 +123,7 @@ kbd { font: inherit; font-size: 13px; color: var(--dim); margin-left: 6px; }
 .page h2 { margin: 44px 0 12px; }
 .role header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 16px; margin: 40px 0 10px; }
 .role h2 { margin: 0; }
+.customers h2 { margin-bottom: 14px; }
 .role dl div { display: grid; grid-template-columns: 200px minmax(0, 68ch); gap: 2px 24px; padding: 13px 14px; margin-inline: -14px; border-top: 1px solid var(--line); }
 .role dl div:target { background: var(--panel); }
 .role dt { font-weight: 550; }

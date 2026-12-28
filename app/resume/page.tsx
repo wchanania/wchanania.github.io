@@ -4,7 +4,7 @@ import { education, jobs, site } from '@/lib/content';
 export const metadata: Metadata = { title: 'Resume' };
 export default () => (
   <article className="wrap page resume">
-    <header><div><h1>{site.name}</h1><p className="dim">Customer success engineering, integrations, automation, and AI</p>
+    <header><div><h1>{site.name}</h1><p className="dim">Enterprise clients, integrations, automation, and AI</p>
       <p className="links"><a href={site.linkedin}>linkedin.com/in/will-chanania</a><a href={site.github}>github.com/wchanania</a></p></div><PrintButton /></header>
     <h2>Experience</h2>
     {jobs.flatMap((j) => j.roles.map((r) => (

@@ -12,7 +12,7 @@ export const site = {
   name: 'Will Chanania',
   url: 'https://willchanania.com',
   role: 'Principal Customer Success Engineer',
-  pitch: 'I keep enterprise integrations running, and I build the automation and AI agents that catch failures before customers do.',
+  pitch: 'I help enterprise clients get their integrations working and keep them that way, and I build the automation and AI that catch problems before clients have to call.',
   linkedin: 'https://www.linkedin.com/in/will-chanania',
   github: 'https://github.com/wchanania',
 };
@@ -30,8 +30,18 @@ export const tools = [
   ['Access control', 'Genetec, Genea, CCure, AMAG, DSX, SALTO'],
 ];
 
+// How the home page introduces the customer-facing side of the career.
+export const customers = [
+  { h: 'Enterprise clients', t: 'I’m a primary technical contact for commercial real estate clients. I moved 13 of them to new infrastructure in about two months, working with each client’s IT team on the outreach, the scheduling, and the server work.', href: '/career/vts/', where: 'VTS' },
+  { h: 'When something breaks', t: 'I’ve led critical incidents, troubleshot on site at New York City buildings, and met with a client’s executives to explain what failed, how we fixed it, and how we’d prevent a repeat.', href: '/career/vts/', where: 'VTS' },
+  { h: 'White-glove support', t: 'I supported more than 200 partners and 1,000 staff at one law firm, then 600 people at another, where I trained partners one on one.', href: '/career/davis-polk/', where: 'Davis Polk' },
+  { h: 'Front-line support', t: 'I helped web hosting customers by phone, chat, and email, and had the highest average satisfaction score of any support representative during my time there.', href: '/career/inmotion-hosting/', where: 'InMotion Hosting' },
+];
+
 // Facts for the assistant that have no page of their own.
 export const background = [
+  'He has worked directly with customers in every role: web hosting customers, law firm partners, insurance customers, small-business owners, and now enterprise commercial real estate clients.',
+  'He says clients and coworkers trust him because they can tell he is looking out for them.',
   'He taught himself n8n, Workato, and Retool.',
   'He double majored in computer science and anthropology because he believes understanding human behavior is critical to building technology that solves real problems.',
 ];
@@ -39,9 +49,9 @@ export const background = [
 export const interests = 'Chess, Raspberry Pi tinkering, space, and Liverpool FC';
 
 export const featured = [
-  { href: '/projects/eden-trading-post/', title: 'Eden Trading Post', where: 'Personal project', text: 'A platform that identifies, prices, and sells trading cards on eBay. I labeled the dataset and trained the vision model that finds the parts of each card.', result: 'In production since May 2026', tech: ['YOLOv8', 'CLIP', 'Python', 'FastAPI', 'React', 'PostgreSQL'] },
-  { href: '/projects/support-agent/', title: 'AI support agent', where: 'VTS', text: 'A Claude agent that investigates support issues across Jira, Zendesk, Datadog, Sentry, Confluence, and the production codebase.', result: '62% less investigation time', tech: ['Claude', 'MCP'] },
   { href: '/projects/failing-integrations/', title: 'Finding failing integrations', where: 'VTS', text: 'I went looking for client integrations that were failing unnoticed, traced the causes, and built the dashboard that tracks the repairs.', result: '150+ found, 40+ resolved in 3 months', tech: ['React', 'SQL', 'Python', 'Retool'] },
+  { href: '/projects/support-agent/', title: 'AI support agent', where: 'VTS', text: 'A Claude agent that investigates support issues across Jira, Zendesk, Datadog, Sentry, Confluence, and the production codebase.', result: '62% less investigation time', tech: ['Claude', 'MCP'] },
+  { href: '/projects/eden-trading-post/', title: 'Eden Trading Post', where: 'Personal project', text: 'A platform that identifies, prices, and sells trading cards on eBay. I labeled the dataset and trained the vision model that finds the parts of each card.', result: 'In production since May 2026', tech: ['YOLOv8', 'CLIP', 'Python', 'FastAPI', 'React', 'PostgreSQL'] },
   { href: '/career/vts/#pipeline', title: 'Support automation pipeline', where: 'VTS', text: 'One pipeline connects Zendesk, Jira, and Slack to create tickets, route escalations, assign squads, and keep statuses in sync.', result: 'Runs 200+ times a day', tech: ['n8n', 'Workato', 'Retool'] },
   { href: '/career/clearcover/', title: 'Support platform', where: 'Clearcover', text: 'A web app that brought 11+ APIs together and automated more than 20 support processes.', result: '30% fewer bug escalations', tech: ['Flask', 'Docker', 'Kubernetes', 'AWS'] },
   { href: '/projects/grid-outage-risk/', title: 'Power grid outage risk', where: 'NYU', text: 'A team platform that predicts county-level outage risk across the U.S. I built the dashboard framework and the Spark analysis layer.', result: '526,000 outages analyzed', tech: ['Spark', 'MongoDB', 'Streamlit'] },

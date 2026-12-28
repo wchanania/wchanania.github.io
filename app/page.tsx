@@ -3,7 +3,7 @@ import { AgentGraph } from '@/components/AgentGraph';
 import { AskBox } from '@/components/Ask';
 import { CareerList, ProjectList } from '@/components/Lists';
 import { Triage } from '@/components/Triage';
-import { education, interests, site, tools } from '@/lib/content';
+import { customers, education, interests, site, tools } from '@/lib/content';
 
 export default function Home() {
   return (
@@ -19,6 +19,10 @@ export default function Home() {
           <p className="links"><a href={site.linkedin}>LinkedIn</a><a href={site.github}>GitHub</a><Link href="/resume/">Resume</Link><Link href="/contact/">Contact</Link></p>
         </div>
         <AgentGraph />
+      </section>
+      <section className="wrap block role customers">
+        <h2>Working with customers</h2>
+        <dl>{customers.map((c) => <div key={c.h}><dt>{c.h}</dt><dd>{c.t} <Link href={c.href}>{c.where}</Link></dd></div>)}</dl>
       </section>
       <section className="wrap block"><h2>Career</h2><CareerList /></section>
       <section className="wrap block"><h2>Projects</h2><ProjectList /></section>

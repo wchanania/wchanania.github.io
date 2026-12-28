@@ -8,7 +8,7 @@ import { Nav } from '@/components/Nav';
 import { site } from '@/lib/content';
 import './globals.css';
 
-const description = `${site.name} is a ${site.role} at VTS who builds integrations, automation, and AI support tooling.`;
+const description = `${site.name} is a ${site.role} at VTS who works with enterprise clients and builds the integrations, automation, and AI that support them.`;
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: { default: site.name, template: `%s | ${site.name}` },
