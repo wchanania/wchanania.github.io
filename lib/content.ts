@@ -12,7 +12,7 @@ export const site = {
   name: 'Will Chanania',
   url: 'https://willchanania.com',
   role: 'Principal Customer Success Engineer',
-  headline: 'When enterprise clients need technical expertise, I show up.',
+  headline: 'When enterprise clients need a technical expert, I show up.',
   pitch: 'I fix the integrations they depend on at VTS, then build tools so they stay fixed.',
   linkedin: 'https://www.linkedin.com/in/will-chanania',
   github: 'https://github.com/wchanania',
