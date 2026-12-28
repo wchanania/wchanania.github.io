@@ -1,0 +1,122 @@
+[
+  {
+    "title": "AI support agent",
+    "summary": "One question pulls evidence from six systems, so an investigation starts with answers instead of browser tabs.",
+    "context": "Built at VTS, 2026.",
+    "slug": "support-agent",
+    "sections": [
+      {
+        "h": "The problem",
+        "p": [
+          "Investigating an escalation meant checking Jira, Zendesk, Datadog, Sentry, Confluence, and the codebase one at a time. Engineers on three teams (T2, T3, and Integrations) repeated that search for each hard issue."
+        ]
+      },
+      {
+        "h": "What I built",
+        "p": [
+          "I built a support agent on Claude, backed by five custom MCP servers that cover Jira, Zendesk, Datadog, Sentry, and Confluence. It can also read the production codebase, but it can’t change it. Someone asks a question once, and the agent gathers the evidence from every system that might hold part of the answer."
+        ]
+      },
+      {
+        "h": "The result",
+        "p": [
+          "Investigation time fell 62% across the three teams."
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Finding 150+ failing integrations",
+    "summary": "Client integrations were failing chronically and unnoticed. I went looking in the data instead of waiting for tickets.",
+    "context": "Built at VTS, 2026.",
+    "slug": "failing-integrations",
+    "sections": [
+      {
+        "h": "The problem",
+        "p": [
+          "Support usually learned about a broken integration when a customer reported it. More than 150 client integrations were failing over and over without being noticed."
+        ]
+      },
+      {
+        "h": "What I did",
+        "p": [
+          "I got access to the integration database and queried it directly. The failures traced back to three causes: customer data integrity, faulty SQL logic, and edge cases the code didn’t handle.",
+          "I then built a React dashboard to track trends and resolution, with Python and JavaScript workflows in Retool that connect to Slack."
+        ]
+      },
+      {
+        "h": "The result",
+        "p": [
+          "More than 40 integrations were fully resolved in three months, and the rest are tracked. Related auto-triage workflows now detect a new failure, diagnose it, and start client outreach before a ticket is filed. Customer-reported tickets fell by about 17% a month, measured in Zendesk."
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Power grid outage risk",
+    "summary": "A platform that predicts county-level power outage risk across the U.S. from outage, weather, grid, and population data.",
+    "context": "Team project with Seungeun Lee, Elina Adibi, and Jithendra Puppala, spring 2026.",
+    "source": "https://github.com/EAdibi/grid-outage-risk-prediction",
+    "slug": "grid-outage-risk",
+    "sections": [
+      {
+        "h": "What I built",
+        "p": [
+          "I built the framework that the team’s Streamlit dashboard runs on. Pages are discovered automatically, so a teammate could add an analysis by adding one file. Shared data helpers and components kept those pages consistent.",
+          "I then added Apache Spark. A cluster console runs three queries over the full dataset (outage hotspots, storm lift, and seasonal patterns) and shows live job status from Spark’s REST API. The county vulnerability map runs through Spark too, and shows the SQL it rebuilds when you change the year."
+        ]
+      },
+      {
+        "h": "The data",
+        "p": [
+          "The project brings together about 526,000 outage events, 831,000 storm events, and 5.8 million grid demand records, along with population, generator, utility, and FEMA disaster data, all in MongoDB."
+        ]
+      },
+      {
+        "h": "How the model did",
+        "p": [
+          "Outages are rare, so the team’s model has to choose between catching nearly all of them and avoiding false alarms. Raising the decision threshold makes that trade."
+        ],
+        "table": [
+          [
+            "Threshold",
+            "Outages caught (recall)",
+            "Alerts that were right (precision)"
+          ],
+          [
+            "0.5",
+            "94.1%",
+            "33.7%"
+          ],
+          [
+            "0.729",
+            "73.6%",
+            "50.1%"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "title": "StudyVibes",
+    "summary": "A web app where students find, join, and organize study sessions for their courses.",
+    "context": "Team project, fall 2025. I made 37 of the 41 commits.",
+    "source": "https://github.com/Table-Titans/StudyVibes",
+    "slug": "studyvibes",
+    "sections": [
+      {
+        "h": "What it does",
+        "p": [
+          "Students register, browse sessions by course, and join one that has space. An organizer sets the location, room type, attendee limit, and a “chill level” from 1 to 5, so people know whether to expect silence or conversation.",
+          "Inside a session, attendees can share text and images and ask for an email reminder before it starts."
+        ]
+      },
+      {
+        "h": "How it works",
+        "p": [
+          "The app runs on Flask with a MySQL database and hand-written SQL. The schema covers users, course offerings, locations, sessions, attendance, tags, shared resources, and reminders. A separate process checks for due reminders and emails them."
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,243 @@
+[
+  {
+    "company": "VTS",
+    "headline": "Principal Customer Success Engineer",
+    "dates": "2024 – Present",
+    "summary": "I own integration strategy for customer success at VTS (View The Space), and I build the automation and AI tooling behind it.",
+    "roles": [
+      {
+        "title": "Principal Customer Success Engineer",
+        "dates": "2026 – Present",
+        "points": [
+          {
+            "h": "Integration strategy",
+            "t": "Report directly to the Chief Customer Officer. Own integration strategy and build-vs-buy decisions across Support, Integrations, and Customer Success."
+          },
+          {
+            "h": "Self-healing triage",
+            "id": "self-healing",
+            "t": "Designed auto-triage workflows that detect new integration failures, diagnose root cause, and start proactive client outreach, shifting integration support from reactive to preventative. Reduced customer-reported tickets by about 17% a month, measured in Zendesk."
+          },
+          {
+            "h": "AI support agent",
+            "id": "support-agent",
+            "t": "Built an AI support agent backed by 5 custom MCP servers spanning Jira, Zendesk, Datadog, Sentry, Confluence, and the production codebase, cutting investigation time by 62% across T2, T3, and Integrations."
+          },
+          {
+            "h": "Platform consolidation",
+            "t": "Led the evaluation of Workato, n8n, Retool, and third-party vendors, and gave leadership a plan to standardize on Retool that saves $250k+ without disrupting production workflows."
+          },
+          {
+            "h": "Failing integrations",
+            "t": "Uncovered 150+ chronically failing client integrations and designed the remediation strategy, mining integration data and building a React dashboard that tracks trends and resolution. Fully resolved 40+ of them in 3 months."
+          },
+          {
+            "h": "Client communications",
+            "t": "Automated monthly client data outreach and market-insight communications in Matik, replacing manual sends and increasing customer touchpoints by 32%."
+          },
+          {
+            "h": "Training",
+            "t": "Trained 13 engineers and analysts across Integrations, Customer Success, Hardware, and Data on Retool and automation design, so workflows no longer depend on a single maintainer."
+          }
+        ]
+      },
+      {
+        "title": "Senior Support Engineer",
+        "dates": "2024 – 2026",
+        "points": [
+          {
+            "h": "Enterprise migration",
+            "t": "Led the migration of 13 enterprise clients from deprecated ngrok edge endpoints to cloud endpoints, managing outreach, scheduling, and hands-on server work from start to finish. All 13 moved in about 2 months."
+          },
+          {
+            "h": "Team leadership",
+            "t": "Stepped in as acting team manager during a 6-month leadership leave, and drove the interviewing, hiring, and onboarding of 3 new team members."
+          },
+          {
+            "h": "Access control",
+            "t": "Primary technical contact for client integrations across Genetec, Genea, CCure, AMAG, DSX, and SALTO, troubleshooting with Datadog traces, event logs, and CLI diagnostics on client servers."
+          },
+          {
+            "h": "Automation pipeline",
+            "id": "pipeline",
+            "t": "Built and owned an integration ecosystem across n8n, Workato, and Retool that runs 200+ times daily, connecting Zendesk, Jira, and Slack for ticket creation, escalation routing, squad assignment, and status syncing."
+          },
+          {
+            "h": "Escalation analytics",
+            "t": "Designed a real-time dashboard with MongoDB aggregation pipelines and a custom JavaScript changelog parser, giving leadership visibility into SLA compliance, escalation paths, and squad performance."
+          },
+          {
+            "h": "AI ticket triage",
+            "t": "Built an n8n workflow that parses ticket data and images, generates issue summaries, and routes incoming requests."
+          },
+          {
+            "h": "Self-service tools",
+            "t": "Created 14 Retool automations that removed 10+ hours of repetitive manual work per week."
+          }
+        ]
+      }
+    ],
+    "slug": "vts"
+  },
+  {
+    "company": "Clearcover",
+    "headline": "Senior Product Support Engineer",
+    "dates": "2022 – 2023",
+    "summary": "I joined as a product support engineer and was promoted within the year, automating support work with Python and internal tools.",
+    "roles": [
+      {
+        "title": "Senior Product Support Engineer",
+        "dates": "2022 – 2023",
+        "points": [
+          {
+            "h": "Support platform",
+            "t": "Designed and developed a Flask web application that integrated 11+ REST APIs, automated over 20 customer support processes, and lowered production bug escalations by 30%. More than 40 people used it."
+          },
+          {
+            "h": "Build and deployment",
+            "t": "Automated the application’s pipeline with Docker, AWS ECR, AWS Secrets Manager, GitHub Actions, Jenkins, and Kubernetes, and triaged deployment failures with the K9s CLI."
+          },
+          {
+            "h": "Backend endpoints",
+            "t": "Built and deployed Python REST API endpoints that automate backend workflows and resolve escalations instantly."
+          },
+          {
+            "h": "Technical training",
+            "t": "Recorded 5+ demonstrations for coworkers on Python, GitHub Actions, unit testing, REST APIs, Datadog, SumoLogic, and Snowflake."
+          },
+          {
+            "h": "Operating reviews",
+            "t": "Coordinated bi-weekly meetings, including the Business Operations Review, to monitor high-priority technical KPIs and demonstrate product enhancements to adjacent teams."
+          }
+        ]
+      },
+      {
+        "title": "Product Support Engineer",
+        "dates": "2022",
+        "points": [
+          {
+            "h": "Production fixes",
+            "t": "Automated remediation of production bugs with Python, refunding 1000+ erroneous charges via Adyen, restoring access for locked-out users, and fixing UTC time zone misconfigurations."
+          },
+          {
+            "h": "Policy change",
+            "t": "Analyzed technical KPIs, identified a business strategy weakness, and presented a policy change that was adopted and saved over $250k annually."
+          },
+          {
+            "h": "Team reporting",
+            "t": "Developed a Python integration with Atlassian’s API to analyze team KPIs."
+          },
+          {
+            "h": "Escalation process",
+            "t": "Designed and implemented a new internal escalation process, eliminating untracked requests over Slack and email."
+          }
+        ]
+      }
+    ],
+    "slug": "clearcover"
+  },
+  {
+    "company": "Davis Polk & Wardwell",
+    "headline": "Senior Computer Support Engineer",
+    "dates": "2019 – 2021",
+    "summary": "I supported technology for more than 600 people in the firm’s New York office.",
+    "roles": [
+      {
+        "title": "Senior Computer Support Engineer",
+        "dates": "2019 – 2021",
+        "points": [
+          {
+            "h": "Office technology",
+            "t": "Responsible for implementation, maintenance, and issue resolution across IP telephony, Windows, iOS, VPN, and hardware for 600+ users."
+          },
+          {
+            "h": "Partner training",
+            "t": "Led 10+ technical demonstrations that made operating systems, mobile device management, and complex legal software more accessible to non-technical users."
+          },
+          {
+            "h": "Outlook automation",
+            "t": "Developed a PowerShell script that automated warnings for oversized Outlook data files. It was adopted firm-wide by 30+ Partners and reduced reported Outlook issues."
+          }
+        ]
+      }
+    ],
+    "slug": "davis-polk"
+  },
+  {
+    "company": "Morrison & Foerster",
+    "headline": "Senior Computer Support Engineer",
+    "dates": "2018 – 2019",
+    "summary": "I gave white-glove technical support to partners and staff, and automated the requests that came up most.",
+    "roles": [
+      {
+        "title": "Senior Computer Support Engineer",
+        "dates": "2018 – 2019",
+        "points": [
+          {
+            "h": "White-glove support",
+            "t": "Supported 200+ partners and 1000+ staff members using Microsoft SCCM, Active Directory, Citrix, and Bash."
+          },
+          {
+            "h": "Windows repair",
+            "t": "Resolved 100+ Windows 10 operating system issues by modifying the Windows Registry."
+          },
+          {
+            "h": "Request automation",
+            "t": "Designed and built a custom PowerShell application for common Active Directory and SCCM requests, lowering ticket escalations by 10% per month."
+          }
+        ]
+      }
+    ],
+    "slug": "morrison-foerster"
+  },
+  {
+    "company": "InMotion Hosting",
+    "headline": "Jr. Systems Administrator",
+    "dates": "2018",
+    "summary": "I kept customers’ Linux servers, sites, and databases healthy.",
+    "roles": [
+      {
+        "title": "Jr. Systems Administrator",
+        "dates": "2018",
+        "points": [
+          {
+            "h": "Linux hosting",
+            "t": "Troubleshot CentOS web-hosting servers with cPanel and Bash, fixing DNS misconfigurations, website and database compromises, and server memory faults."
+          },
+          {
+            "h": "Database repair",
+            "t": "Repaired 20+ customer MySQL databases with phpMyAdmin and a custom JavaScript script."
+          },
+          {
+            "h": "Issue analytics",
+            "t": "Created analytics that identified common issues and gave Product and Infrastructure teams feedback on customer needs and technical debt."
+          }
+        ]
+      }
+    ],
+    "slug": "inmotion-hosting"
+  },
+  {
+    "company": "Upstart IT",
+    "headline": "Owner",
+    "dates": "2016 – Present",
+    "summary": "My freelance practice for small businesses that need a website, IT support, or both.",
+    "roles": [
+      {
+        "title": "Owner",
+        "dates": "2016 – Present",
+        "points": [
+          {
+            "h": "Websites",
+            "t": "Designed, built, and maintain small-business websites for 4 clients."
+          },
+          {
+            "h": "Managed IT",
+            "t": "Provide managed IT support across the full stack, including MySQL, Linux, Python, Node.js, WordPress, IP telephony, SEO, Windows, macOS, and iOS."
+          }
+        ]
+      }
+    ],
+    "slug": "upstart-it"
+  }
+]

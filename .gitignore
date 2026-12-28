@@ -1,5 +1,8 @@
-_site
-.sass-cache
-.jekyll-metadata
-**.orig
-img/.DS_Store
+node_modules/
+.next/
+out/
+.env*
+.wrangler/
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store

@@ -1,0 +1,20 @@
+# The chat's cloud function. The website itself is hosted on GitHub Pages.
+name = "personal-website-chat"
+main = "server/worker.ts"
+compatibility_date = "2026-12-01"
+
+[vars]
+ALLOWED_ORIGINS = "https://willchanania.com,https://www.willchanania.com"
+# The API key is a secret, never in this file. Add ANTHROPIC_API_KEY in the
+# Cloudflare dashboard, or run: npx wrangler secret put ANTHROPIC_API_KEY
+
+# Questions per minute, counted separately in each Cloudflare location.
+[[ratelimits]]
+name = "PER_VISITOR"
+namespace_id = "1001"
+simple = { limit = 5, period = 60 }
+
+[[ratelimits]]
+name = "EVERYONE"
+namespace_id = "1002"
+simple = { limit = 30, period = 60 }
