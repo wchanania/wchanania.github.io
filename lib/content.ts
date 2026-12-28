@@ -33,13 +33,16 @@ export const tools = [
 // How the home page introduces the customer-facing side of the career.
 export const customers = [
   { h: 'Enterprise clients', t: 'I’m a primary technical contact for commercial real estate clients. I moved 13 of them to new infrastructure in about two months, working with each client’s IT team on the outreach, the scheduling, and the server work.', href: '/career/vts/', where: 'VTS' },
-  { h: 'When something breaks', t: 'I’ve led critical incidents, troubleshot on site at New York City buildings, and met with a client’s executives to explain what failed, how we fixed it, and how we’d prevent a repeat.', href: '/career/vts/', where: 'VTS' },
+  { h: 'Showing up in person', t: 'To solve a long-standing hardware problem at a key client’s building, I went there several times, until we had a fix that lasted. The relationship came out stronger.', href: '/career/vts/', where: 'VTS' },
+  { h: 'When something breaks', t: 'I step in right away and stay until it’s fixed. I resolved one enterprise client’s escalation in under a week, and I’ve met with a client’s executives to explain what failed and how we’d prevent a repeat.', href: '/career/vts/', where: 'VTS' },
   { h: 'White-glove support', t: 'I supported more than 200 partners and 1,000 staff at one law firm, then 600 people at another, where I trained partners one on one.', href: '/career/davis-polk/', where: 'Davis Polk' },
   { h: 'Front-line support', t: 'I helped web hosting customers by phone, chat, and email, and had the highest average satisfaction score of any support representative during my time there.', href: '/career/inmotion-hosting/', where: 'InMotion Hosting' },
 ];
 
 // Facts for the assistant that have no page of their own.
 export const background = [
+  'When he troubleshoots for a customer, he looks for the long-term problem as well as the immediate one. If he does not know an answer, he says so and finds the person who does.',
+  'He likes teaching: he has mentored teammates, trained new hires, and trained law firm partners one on one.',
   'He has worked directly with customers in every role: web hosting customers, law firm partners, insurance customers, small-business owners, and now enterprise commercial real estate clients.',
   'He says clients and coworkers trust him because they can tell he is looking out for them.',
   'He taught himself n8n, Workato, and Retool.',

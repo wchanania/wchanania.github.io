@@ -62,16 +62,32 @@
             "t": "Primary technical contact for client integrations across Genetec, Genea, CCure, AMAG, DSX, and SALTO, troubleshooting with Datadog traces, event logs, and CLI diagnostics on client servers."
           },
           {
+            "h": "On-site troubleshooting",
+            "t": "Took on a long-standing hardware problem at a key client’s building. I visited several times, worked through it with the client’s side and our own teams until we had a lasting fix, and the relationship came out stronger."
+          },
+          {
             "h": "Enterprise migration",
             "t": "Led the migration of 13 enterprise clients from deprecated ngrok edge endpoints to cloud endpoints. I worked with each client’s IT team on outreach, scheduling, and the hands-on server work, and moved all 13 in about 2 months."
           },
           {
+            "h": "Client escalations",
+            "t": "Stepped in on an enterprise client’s escalation right away and resolved it in under a week."
+          },
+          {
             "h": "Critical incidents",
-            "t": "Led critical incidents from first report to resolution, troubleshot on site at New York City buildings, and represented Engineering in a meeting with a client’s executives to explain a failure, the fix, and how we would prevent a repeat."
+            "t": "Led critical incidents from first report to resolution, and represented Engineering in a meeting with a client’s executives to explain a failure, the fix, and how we would prevent a repeat."
           },
           {
             "h": "Team leadership",
-            "t": "Stepped in as acting team manager during a 6-month leadership leave, and drove the interviewing, hiring, and onboarding of 3 new team members."
+            "t": "Stepped in as acting team manager during a 6-month leadership leave, and kept the team steady and productive through a period of change. Drove the interviewing, hiring, and onboarding of 3 new team members."
+          },
+          {
+            "h": "Ticket ownership",
+            "t": "In less than a year, resolved 21% of all the tickets the team had ever received, and cleared more than 200 others from the backlog. I look for the long-term problem behind a ticket as well as the immediate one."
+          },
+          {
+            "h": "Mentoring",
+            "t": "Trained new team members, and helped the integrations and support teams build their technical skills."
           },
           {
             "h": "Automation pipeline",
