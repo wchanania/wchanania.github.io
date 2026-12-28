@@ -10,7 +10,7 @@ export function Triage() {
   const { lines, best, errors, lastGood, firstBad } = triage(log);
 
   const change = (text: string) => { run.current?.abort(); setSecond(null); setLog(text); };
-  const askClaude = async () => {
+  const askAI = async () => {
     const mine = (run.current = new AbortController());
     setSecond({ text: '', busy: true });
     try {
@@ -40,13 +40,13 @@ export function Triage() {
               <dt>Next step</dt><dd>{best.rule.next}</dd>
               <dt>Client note</dt><dd>{best.rule.note ?? 'Not needed. This can be fixed without them.'}</dd>
             </dl>
-          </> : errors.length ? <><h3>No rule matches</h3><p className="dim">The rules don’t recognize this failure. Claude can take a look.</p></>
+          </> : errors.length ? <><h3>No rule matches</h3><p className="dim">The rules don’t recognize this failure. AI can take a look.</p></>
             : <><h3>No failure found</h3><p className="dim">Nothing in this log looks like an error.</p></>}
-          {second ? <div className="second" aria-live="polite" aria-busy={second.busy}><h4>Claude’s read</h4><p className={second.text ? '' : 'thinking'}>{second.text || 'Reading the log'}</p></div>
-            : <button type="button" className="ghost" disabled={!log.trim()} onClick={askClaude}>Get Claude’s read</button>}
+          {second ? <div className="second" aria-live="polite" aria-busy={second.busy}><h4>AI read</h4><p className={second.text ? '' : 'thinking'}>{second.text || 'Reading the log'}</p></div>
+            : <button type="button" className="ghost" disabled={!log.trim()} onClick={askAI}>Get an AI read</button>}
         </div>
       </div>
-      <p className="fine">Sample data. The building and systems are made up. Rules run in your browser; Claude only sees the log if you ask it to.</p>
+      <p className="fine">Sample data. The building and systems are made up. Rules run in your browser; the log goes to an AI model only if you ask for its read.</p>
     </div>
   );
 }

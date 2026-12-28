@@ -84,7 +84,7 @@ export function AskProvider({ children }: { children: ReactNode }) {
               onKeyDown={(e) => { if (e.key === 'Enter' && !e.shiftKey && !e.nativeEvent.isComposing) { e.preventDefault(); submit(); } }} />
             <button type="submit" disabled={busy || !draft.trim()}>Ask</button>
           </form>
-          <p className="fine">Answers come from Claude and can be wrong.</p>
+          <p className="fine">AI-generated answers can be wrong.</p>
         </div>
       </dialog>
     </Ctx>

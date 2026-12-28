@@ -24,7 +24,7 @@ export default function Home() {
       <section className="wrap block"><h2>Projects</h2><ProjectList /></section>
       <section className="wrap block" id="triage">
         <h2>Break an integration</h2>
-        <p className="lead">Pick a failure or edit the log. Rules find the known causes instantly, and Claude can take the ones they miss.</p>
+        <p className="lead">Pick a failure or edit the log. Rules find the known causes instantly, and AI can take the ones they miss.</p>
         <Triage />
       </section>
       <section className="wrap block two">
