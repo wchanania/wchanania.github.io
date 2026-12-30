@@ -6,6 +6,7 @@ Will Chanania's personal site: a static Next.js site on GitHub Pages, plus one s
 - `lib/content.ts`: intro, featured projects, tools and education.
 - `lib/prompt.ts`: the assistant's instructions. It only knows what's on the site.
 - `lib/triage.ts`: rules for the log triage demo.
+- `lib/spam.ts`: rules that stop sales pitches in the contact form. The form also uses hCaptcha, which only blocks bots if it's chosen as the Block Spam option at app.web3forms.com.
 - `server/worker.ts`: Cloudflare Worker that holds the API key, limits use and streams Claude's answers.
 
 ## Run it
